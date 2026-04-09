@@ -1,0 +1,10 @@
+transformers
+peft
+tqdm
+datasets
+torch
+pandas
+matplotlib
+trl
+transformers
+scikit-learn
